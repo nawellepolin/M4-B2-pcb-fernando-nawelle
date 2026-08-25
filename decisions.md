@@ -8,21 +8,21 @@
 > Une seule option implémentée jusqu'à l'inférence. Les 2 autres sont
 > estimées (mini-prototypes + sources publiques).
 
-**Choix** : ☐ Option A (CNN scratch) ☐ Option B (Transfer learning) ☐ Option C (Zero-shot CLIP)
+**Choix** : ☐ Option A (CNN scratch) ☑ Option B (Transfer learning) ☐ Option C (Zero-shot CLIP)
 
 **Argument** :
-- ...
-- ...
-- ...
+- Le dataset est modeste (~2 100 images, 7 classes), donc un backbone pré-entraîné limite le besoin de données.
+- ResNet-18 gelé permet d'entraîner seulement la tête de classification : coût CPU raisonnable et inference reproductible.
+- Le fichier `src/option_b_transfer_fernando.py` sert de variante Fernando pour tester un modèle séparé du binôme.
 
 ## 2. Répartition des tâches binôme
 
 | Tâche | Membre 1 (`<prénom1>`) | Membre 2 (`<prénom2>`) | Modalité |
 |---|---|---|---|
-| Setup repo + EDA | ... | ... | pair-coding MP ? |
-| Implémentation option | ... | ... | ... |
-| Comparatif économique | ... | ... | ... |
-| README + restitution | ... | ... | ... |
+| Setup repo + EDA | Fernando | Nawelle | async + test croisé |
+| Implémentation option | Fernando : `option_b_transfer_fernando.py` | Nawelle : variante séparée | branches nominatives |
+| Comparatif économique | Fernando | Nawelle | 1 mesuré + 2 estimés |
+| README + restitution | Fernando : démo technique | Nawelle : argumentation économique | préparation duo |
 
 ## 3. Coordination Discord
 
@@ -38,16 +38,16 @@
 
 ## 5. Restitution duo mardi 1ᵉʳ sept (rentrée M5)
 
-- **Membre 1** présente : (démo technique 3 min)
-- **Membre 2** présente : (argumentation économique 2 min)
+- **Fernando** présente : démo technique du transfer learning et de l'inférence.
+- **Nawelle** présente : argumentation économique et verdict.
 - 5 min total + 5 min discussion
 
 ## 6. Points négociés (à expliciter en cas de désaccord)
 
 > Si vous n'êtes pas d'accord sur un choix, tracez-le honnêtement ici.
 
-- ...
+- Décision actuelle : chacun garde une variante testable pour comparer sans écraser le travail de l'autre.
 
 ---
 
-*Décisions tracées par le binôme `<prénom1>` × `<prénom2>` — `<date>`.*
+*Décisions tracées par le binôme Fernando × Nawelle — 2026-08-25.*
